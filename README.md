@@ -37,54 +37,6 @@ roles:
   - UI/UX & Graphic Designer
 ```
 
-## Featured Projects
-
-<p align="center">
-  <sub>A selection of projects focused on applied machine learning and useful software.</sub>
-</p>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>GRED-S</h3>
-      <strong>Grievance Recognition and Detection System</strong>
-      <p>An AI-assisted grievance detection project using YOLO-based computer vision to identify and classify grievance-related categories, helping streamline grievance handling.</p>
-      <p><strong>Core stack</strong><br/>
-      <img src="https://skillicons.dev/icons?i=python,pytorch&theme=dark" alt="Python and PyTorch" /></p>
-      <p><sub>Python · PyTorch · YOLO · Computer Vision · Machine Learning</sub></p>
-      <p><a href="https://github.com/sanyukt63/Nirnay-AI">Source repository (private / access restricted)</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>RAVE-S</h3>
-      <strong>Retrieval-Augmented Verification System</strong>
-      <p>A document question-answering and verification workflow that extracts PDF content, retrieves relevant passages, and produces grounded responses with citations.</p>
-      <p><strong>Pipeline</strong><br/><code>PDF → PyMuPDF → Chunking → Embeddings → FAISS → Gemini → Citations</code></p>
-      <p><sub>Python · Sentence Transformers · FAISS · PyMuPDF · Gemini API · RAG</sub></p>
-      <p><a href="https://github.com/sanyukt63">Source repository: add public URL</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>CLINIQ-S</h3>
-      <strong>Clinic Intelligent Appointment & Queue System</strong>
-      <p>A clinic workflow concept designed to organize patient appointments and queues, with the goal of making scheduling clearer and reducing avoidable waiting.</p>
-      <p><sub>Technologies: see the project repository for the verified implementation stack.</sub></p>
-      <p><a href="https://github.com/sanyukt63">Source repository: add public URL</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>YANTRADRISHTI</h3>
-      <strong>Machine Failure Prediction Using Machine Learning</strong>
-      <p>A predictive-maintenance project that applies machine-learning models to estimate machine failure risk. Model selection considers evaluation measures such as F1-score and recall.</p>
-      <p><sub>Python · Scikit-learn · Pandas · NumPy · HTML · CSS · JavaScript</sub></p>
-      <p><a href="https://github.com/sanyukt63/YANTRADRISHTI">Source repository (private / access restricted)</a></p>
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <sub>Live demos are added only when a stable public deployment is available. Private repositories are not made public by linking them here.</sub>
-</p>
-
 ## Tech Stack
 
 **Languages**
@@ -141,13 +93,6 @@ roles:
     <img alt="Animated contribution snake" src="https://cdn.jsdelivr.net/gh/sanyukt63/sanyukt63@output/github-contribution-grid-snake.svg" />
   </picture>
 </p>
-
-## Pac-Man — Contribution Hunter
-
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/sanyukt63/sanyukt63@output/github-contribution-grid-snake.svg" alt="Contribution snake animation" />
-</p>
-<p align="center"><sub>Pac-Man animation is not enabled yet; this profile only embeds the verified contribution snake.</sub></p>
 
 ## Achievements & Experience
 
